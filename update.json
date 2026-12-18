@@ -1,0 +1,4 @@
+{
+ "code": 200,
+ "data": "{\"version\":23992,\"betaVersion\":23992,\"apkUrl\":\"https://raw.githubusercontent.com/geonsme/carcast-update/main/apk/mycar-23.9.92-23992.apk\",\"betaApkUrl\":\"https://raw.githubusercontent.com/geonsme/carcast-update/main/apk/mycar-23.9.92-23992.apk\",\"carLinkVersion\":0,\"carLinkApkUrl\":\"\",\"updateContent\":\"车机投屏宝 23.9.92：更新改为 GitHub 托管端点（公开更新仓）。\",\"isForce\":false}"
+}
