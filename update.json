@@ -1,4 +1,4 @@
 {
  "code": 200,
- "data": "{\"version\":23993,\"betaVersion\":23993,\"apkUrl\":\"https://raw.githubusercontent.com/geonsme/carcast-update/main/apk/mycar-23.9.93-23993.apk\",\"betaApkUrl\":\"https://raw.githubusercontent.com/geonsme/carcast-update/main/apk/mycar-23.9.93-23993.apk\",\"carLinkVersion\":0,\"carLinkApkUrl\":\"\",\"updateContent\":\"车机投屏宝 23.9.93（第三方）：1) 手机端首次授权屏幕录制后，后续投屏自动复用授权，不再重复弹出系统授权；2) 设置页「版本更新」增加「（第三方）」标识。\",\"isForce\":false}"
+ "data": "{\"version\":23994,\"betaVersion\":23994,\"apkUrl\":\"https://raw.githubusercontent.com/geonsme/carcast-update/main/apk/mycar-23.9.94-23994.apk\",\"betaApkUrl\":\"https://raw.githubusercontent.com/geonsme/carcast-update/main/apk/mycar-23.9.94-23994.apk\",\"carLinkVersion\":0,\"carLinkApkUrl\":\"\",\"updateContent\":\"1. 新增数据网络（流量中继）兜底投屏：Wi-Fi/热点断开时自动切到车机/手机双流量卡中继继续投屏，热点恢复后自动回切局域网；2. 录屏授权首次授权后自动复用，不再每次弹窗选择；3. 更新按钮标注（第三方）\",\"isForce\":false}"
 }
