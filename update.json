@@ -1,4 +1,4 @@
 {
  "code": 200,
- "data": "{\"version\":23995,\"betaVersion\":23995,\"apkUrl\":\"https://raw.githubusercontent.com/geonsme/carcast-update/main/apk/mycar-23.9.95-23995.apk\",\"betaApkUrl\":\"https://raw.githubusercontent.com/geonsme/carcast-update/main/apk/mycar-23.9.95-23995.apk\",\"carLinkVersion\":0,\"carLinkApkUrl\":\"\",\"updateContent\":\"1. 手机端默认竖屏、不支持横屏，投屏分辨率固定为一加12竖屏1440×3168，默认为原画质；2. 车机端默认显示顶部状态栏和底部导航栏、默认隐藏投屏窗口底部按键、默认停用USB有线连接（均可在设置中自行调整）；3. 新增数据网络（流量中继）兜底投屏（预留配置）。\",\"isForce\":false}"
+ "data": "{\"version\":23996,\"betaVersion\":23996,\"apkUrl\":\"https://gh-proxy.com/https://raw.githubusercontent.com/geonsme/carcast-update/main/apk/mycar-23.9.96-23996.apk\",\"betaApkUrl\":\"https://gh-proxy.com/https://raw.githubusercontent.com/geonsme/carcast-update/main/apk/mycar-23.9.96-23996.apk\",\"carLinkVersion\":0,\"carLinkApkUrl\":\"\",\"updateContent\":\"1. 修复自动更新下载卡 0%：新增多源加速下载（GitHub 镜像自动切换 + 断点续传 + 进度精确显示），更新包改由镜像分发；2. 手机默认竖屏/原画质/固定一加12竖屏 1440×3168；3. 车机默认顶/底状态栏开、隐藏投屏底部按键、停用USB有线连接。\",\"isForce\":false}"
 }
