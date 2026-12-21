@@ -1,4 +1,4 @@
 {
  "code": 200,
- "data": "{\"version\":23998,\"betaVersion\":23998,\"apkUrl\":\"https://gh-proxy.com/https://raw.githubusercontent.com/geonsme/carcast-update/main/apk/mycar-23.9.98-23998.apk\",\"betaApkUrl\":\"https://gh-proxy.com/https://raw.githubusercontent.com/geonsme/carcast-update/main/apk/mycar-23.9.98-23998.apk\",\"carLinkVersion\":0,\"carLinkApkUrl\":\"\",\"updateContent\":\"1. 流量模式上线：无车机热点/局域网时，手机与车机自动经 WAN 中继配对连接，热点恢复自动回切；2. 修复车机热点开关/频繁开关后无法自动重连；3. 车机投屏窗口默认初始大小固定为一加12竖屏比例1440:3168、高占车机可用高度一半；4. 自动更新下载走多源加速代理。\",\"isForce\":false}"
+ "data": "{\"version\":23999,\"betaVersion\":23999,\"apkUrl\":\"https://gh-proxy.com/https://raw.githubusercontent.com/geonsme/carcast-update/main/apk/mycar-23.9.99-23999.apk\",\"betaApkUrl\":\"https://gh-proxy.com/https://raw.githubusercontent.com/geonsme/carcast-update/main/apk/mycar-23.9.99-23999.apk\",\"carLinkVersion\":0,\"carLinkApkUrl\":\"\",\"updateContent\":\"1. 加固局域网/热点与流量中继切换：修复车机切回局域网后反复重连、中继反复配对的乒乓问题；2. 修复手机中继桥等待配对 30 秒被读超时打断、反复重拨；3. 修复流量模式回切局域网后手机停止搜索热点、车机已连局域网仍误拨中继；4. 清理连接/断开竞态导致的旧通道误拆新连接与僵尸重试。\",\"isForce\":false}"
 }
