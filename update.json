@@ -1,4 +1,4 @@
 {
  "code": 200,
- "data": "{\"version\":23997,\"betaVersion\":23997,\"apkUrl\":\"https://gh-proxy.com/https://raw.githubusercontent.com/geonsme/carcast-update/main/apk/mycar-23.9.97-23997.apk\",\"betaApkUrl\":\"https://gh-proxy.com/https://raw.githubusercontent.com/geonsme/carcast-update/main/apk/mycar-23.9.97-23997.apk\",\"carLinkVersion\":0,\"carLinkApkUrl\":\"\",\"updateContent\":\"1. 修复车机热点关闭再开/频繁开关后手机无法自动重连（同IP新连接被忽略、旧通道迟关闭误清、延迟停搜误杀等），无需再杀进程重启；2. 车机投屏窗口初始大小改为一加12竖屏比例1440:3168、高度占车机可用高度一半，不再遮挡车机下半部分，用户仍可自行缩放。\",\"isForce\":false}"
+ "data": "{\"version\":23998,\"betaVersion\":23998,\"apkUrl\":\"https://gh-proxy.com/https://raw.githubusercontent.com/geonsme/carcast-update/main/apk/mycar-23.9.98-23998.apk\",\"betaApkUrl\":\"https://gh-proxy.com/https://raw.githubusercontent.com/geonsme/carcast-update/main/apk/mycar-23.9.98-23998.apk\",\"carLinkVersion\":0,\"carLinkApkUrl\":\"\",\"updateContent\":\"1. 流量模式上线：无车机热点/局域网时，手机与车机自动经 WAN 中继配对连接，热点恢复自动回切；2. 修复车机热点开关/频繁开关后无法自动重连；3. 车机投屏窗口默认初始大小固定为一加12竖屏比例1440:3168、高占车机可用高度一半；4. 自动更新下载走多源加速代理。\",\"isForce\":false}"
 }
