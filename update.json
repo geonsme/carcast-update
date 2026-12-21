@@ -1,4 +1,4 @@
 {
  "code": 200,
- "data": "{\"version\":23996,\"betaVersion\":23996,\"apkUrl\":\"https://gh-proxy.com/https://raw.githubusercontent.com/geonsme/carcast-update/main/apk/mycar-23.9.96-23996.apk\",\"betaApkUrl\":\"https://gh-proxy.com/https://raw.githubusercontent.com/geonsme/carcast-update/main/apk/mycar-23.9.96-23996.apk\",\"carLinkVersion\":0,\"carLinkApkUrl\":\"\",\"updateContent\":\"1. 修复自动更新下载卡 0%：新增多源加速下载（GitHub 镜像自动切换 + 断点续传 + 进度精确显示），更新包改由镜像分发；2. 手机默认竖屏/原画质/固定一加12竖屏 1440×3168；3. 车机默认顶/底状态栏开、隐藏投屏底部按键、停用USB有线连接。\",\"isForce\":false}"
+ "data": "{\"version\":23997,\"betaVersion\":23997,\"apkUrl\":\"https://gh-proxy.com/https://raw.githubusercontent.com/geonsme/carcast-update/main/apk/mycar-23.9.97-23997.apk\",\"betaApkUrl\":\"https://gh-proxy.com/https://raw.githubusercontent.com/geonsme/carcast-update/main/apk/mycar-23.9.97-23997.apk\",\"carLinkVersion\":0,\"carLinkApkUrl\":\"\",\"updateContent\":\"1. 修复车机热点关闭再开/频繁开关后手机无法自动重连（同IP新连接被忽略、旧通道迟关闭误清、延迟停搜误杀等），无需再杀进程重启；2. 车机投屏窗口初始大小改为一加12竖屏比例1440:3168、高度占车机可用高度一半，不再遮挡车机下半部分，用户仍可自行缩放。\",\"isForce\":false}"
 }
