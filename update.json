@@ -1,4 +1,4 @@
 {
  "code": 200,
- "data": "{\"version\":23999,\"betaVersion\":23999,\"apkUrl\":\"https://gh-proxy.com/https://raw.githubusercontent.com/geonsme/carcast-update/main/apk/mycar-23.9.99-23999.apk\",\"betaApkUrl\":\"https://gh-proxy.com/https://raw.githubusercontent.com/geonsme/carcast-update/main/apk/mycar-23.9.99-23999.apk\",\"carLinkVersion\":0,\"carLinkApkUrl\":\"\",\"updateContent\":\"1. 加固局域网/热点与流量中继切换：修复车机切回局域网后反复重连、中继反复配对的乒乓问题；2. 修复手机中继桥等待配对 30 秒被读超时打断、反复重拨；3. 修复流量模式回切局域网后手机停止搜索热点、车机已连局域网仍误拨中继；4. 清理连接/断开竞态导致的旧通道误拆新连接与僵尸重试。\",\"isForce\":false}"
+ "data": "{\"version\":239100,\"betaVersion\":239100,\"apkUrl\":\"https://gh-proxy.com/https://raw.githubusercontent.com/geonsme/carcast-update/main/apk/mycar-23.9.100-239100.apk\",\"betaApkUrl\":\"https://gh-proxy.com/https://raw.githubusercontent.com/geonsme/carcast-update/main/apk/mycar-23.9.100-239100.apk\",\"carLinkVersion\":0,\"carLinkApkUrl\":\"\",\"updateContent\":\"1. 取消 WiFi 转流量中继，仅保留车机热点同一局域网直连；2. 修复 WiFi 断连/设备离线再上线自动重连（手机断线 state-0 处理、断网后保持广播搜网、UDP 监听重建、热点闪断恢复）；3. 修复手机端免授权 Shell 处理偶发失败（独立线程等待+重试+PROJECT_MEDIA appops 校验）。\",\"isForce\":false}"
 }
