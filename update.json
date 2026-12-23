@@ -1,4 +1,4 @@
 {
  "code": 200,
- "data": "{\"version\":239100,\"betaVersion\":239100,\"apkUrl\":\"https://gh-proxy.com/https://raw.githubusercontent.com/geonsme/carcast-update/main/apk/mycar-23.9.100-239100.apk\",\"betaApkUrl\":\"https://gh-proxy.com/https://raw.githubusercontent.com/geonsme/carcast-update/main/apk/mycar-23.9.100-239100.apk\",\"carLinkVersion\":0,\"carLinkApkUrl\":\"\",\"updateContent\":\"1. 取消 WiFi 转流量中继，仅保留车机热点同一局域网直连；2. 修复 WiFi 断连/设备离线再上线自动重连（手机断线 state-0 处理、断网后保持广播搜网、UDP 监听重建、热点闪断恢复）；3. 修复手机端免授权 Shell 处理偶发失败（独立线程等待+重试+PROJECT_MEDIA appops 校验）。\",\"isForce\":false}"
+ "data": "{\"version\":239101,\"betaVersion\":239101,\"apkUrl\":\"https://gh-proxy.com/https://raw.githubusercontent.com/geonsme/carcast-update/main/apk/mycar-23.9.101-239101.apk\",\"betaApkUrl\":\"https://gh-proxy.com/https://raw.githubusercontent.com/geonsme/carcast-update/main/apk/mycar-23.9.101-239101.apk\",\"carLinkVersion\":0,\"carLinkApkUrl\":\"\",\"updateContent\":\"1. 修复投屏黑屏/崩溃/无画面（推流委托读错、合成类分支字段、帧发送背压反向、编码器尺寸能力降级）；2. 关闭 WiFi 转流量中继，仅保留车机热点局域网直连；3. 加固 WiFi 断连/离线重连与免授权 Shell 重试校验；4. 通过 18 项混沌验收（WiFi/流量/断网/杀进程/飞行模式/长断网等）。\",\"isForce\":false}"
 }
